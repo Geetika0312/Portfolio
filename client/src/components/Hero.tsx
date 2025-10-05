@@ -1,5 +1,7 @@
 import { Mail, Linkedin, Phone, Github } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
+import profileImage from "@assets/IMG-20241228-WA0270_1759701160898.jpg";
 
 export default function Hero() {
   const scrollToSection = (id: string) => {
@@ -12,6 +14,13 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-background to-chart-2/10 -z-10" />
       
       <div className="max-w-4xl mx-auto px-6 py-20 text-center">
+        <div className="mb-8 flex justify-center">
+          <Avatar className="w-32 h-32 md:w-40 md:h-40 border-4 border-primary/20" data-testid="img-profile">
+            <AvatarImage src={profileImage} alt="Geetika Hanumara" />
+            <AvatarFallback className="text-3xl">GH</AvatarFallback>
+          </Avatar>
+        </div>
+        
         <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6" data-testid="text-hero-name">
           Geetika Hanumara
         </h1>
