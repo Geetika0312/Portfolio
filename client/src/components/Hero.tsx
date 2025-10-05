@@ -30,7 +30,7 @@ export default function Hero() {
         </h1>
         
         <p className="text-xl md:text-2xl text-muted-foreground mb-4" data-testid="text-hero-title">
-          Software Engineer
+          Software Developer
         </p>
         
         <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto mb-12" data-testid="text-hero-tagline">
