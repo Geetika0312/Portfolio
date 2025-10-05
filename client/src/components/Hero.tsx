@@ -16,7 +16,11 @@ export default function Hero() {
       <div className="max-w-4xl mx-auto px-6 py-20 text-center">
         <div className="mb-8 flex justify-center">
           <Avatar className="w-32 h-32 md:w-40 md:h-40 border-4 border-primary/20" data-testid="img-profile">
-            <AvatarImage src={profileImage} alt="Geetika Hanumara" />
+            <AvatarImage 
+              src={profileImage} 
+              alt="Geetika Hanumara"
+              className="object-cover object-[center_20%]"
+            />
             <AvatarFallback className="text-3xl">GH</AvatarFallback>
           </Avatar>
         </div>
