@@ -30,11 +30,11 @@ export default function Hero() {
         </h1>
         
         <p className="text-xl md:text-2xl text-muted-foreground mb-4" data-testid="text-hero-title">
-          Software Developer
+          Cloud & Infrastructure Engineer
         </p>
         
         <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto mb-12" data-testid="text-hero-tagline">
-          Specializing in Full-Stack Development, Cloud Solutions & Machine Learning
+          Architecting resilient cloud platforms and automating DevOps lifecycles at scale
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4 mb-12">

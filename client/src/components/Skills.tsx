@@ -1,4 +1,4 @@
-import { Code, Globe, Database, Cloud, Brain, BarChart, Settings } from "lucide-react";
+import { Cloud, Server, Shield, Terminal, Database, Code, Layout, Settings } from "lucide-react";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 
@@ -10,39 +10,44 @@ interface SkillCategory {
 
 const skillCategories: SkillCategory[] = [
   {
-    title: "Languages & Tools",
-    icon: Code,
-    skills: ["Python", "Java", "C#", "JavaScript", "SQL", ".NET", "Git", "Docker"]
-  },
-  {
-    title: "Web Development",
-    icon: Globe,
-    skills: ["React.js", "HTML", "CSS", "Node.js", "REST APIs"]
-  },
-  {
-    title: "Database",
-    icon: Database,
-    skills: ["MySQL", "MongoDB", "Firebase", "SQL Server"]
-  },
-  {
-    title: "Cloud & DevOps",
+    title: "Cloud & Platform",
     icon: Cloud,
-    skills: ["Microsoft Azure", "Docker", "GitHub Actions", "Railway", "CI/CD"]
+    skills: ["Azure App Services", "AKS", "Container Apps", "Storage", "Azure Functions", "Key Vault", "Azure DevOps", "Multi-cloud", "Platform-as-a-Product"]
   },
   {
-    title: "Machine Learning",
-    icon: Brain,
-    skills: ["PyTorch", "TensorFlow", "NumPy", "OpenCV"]
+    title: "Infrastructure as Code",
+    icon: Server,
+    skills: ["Terraform", "Azure Bicep", "ARM Templates", "Ansible", "Infrastructure automation", "Policy-as-Code"]
   },
   {
-    title: "Analytics",
-    icon: BarChart,
-    skills: ["Power BI", "Google Sheets", "Excel"]
+    title: "Container & Orchestration",
+    icon: Layout,
+    skills: ["Kubernetes", "AKS", "Docker", "Helm", "Docker Compose", "Microservices"]
   },
   {
-    title: "Methodologies",
+    title: "DevOps & CI/CD",
     icon: Settings,
-    skills: ["Agile", "Scrum", "CI/CD", "Version Control", "Trello"]
+    skills: ["GitHub Actions", "Azure Pipelines", "GitOps", "ArgoCD", "Jenkins", "GitLab CI/CD"]
+  },
+  {
+    title: "Monitoring & Observability",
+    icon: Terminal,
+    skills: ["Prometheus", "Grafana", "Azure Monitor", "Application Insights", "ELK Stack", "Log Analytics", "Tracing"]
+  },
+  {
+    title: "Networking & Security",
+    icon: Shield,
+    skills: ["Azure VNet", "NSGs", "App Gateway", "Load Balancers", "SSL/TLS", "Azure AD (Entra ID)", "RBAC", "Zero Trust"]
+  },
+  {
+    title: "Scripting & Development",
+    icon: Code,
+    skills: ["PowerShell", "Azure CLI", "Bash", "Python", "C#", "JavaScript", ".NET", "Node.js", "React.js", "REST APIs"]
+  },
+  {
+    title: "Databases & Data",
+    icon: Database,
+    skills: ["PostgreSQL", "MySQL", "MongoDB", "Azure SQL Database", "Migration", "Performance tuning"]
   }
 ];
 
@@ -51,13 +56,13 @@ export default function Skills() {
     <section id="skills" className="py-20 px-6">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-4xl font-semibold mb-4 text-center" data-testid="text-skills-heading">
-          Skills & Technologies
+          Technical Skills
         </h2>
         <p className="text-muted-foreground text-center mb-12 max-w-2xl mx-auto">
-          A comprehensive toolkit built through academic projects and professional experience
+          Specialized expertise in cloud infrastructure, DevOps automation, and modern software development
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {skillCategories.map((category, idx) => {
             const Icon = category.icon;
             return (
@@ -66,7 +71,7 @@ export default function Skills() {
                   <div className="p-2 rounded-md bg-primary/10">
                     <Icon className="w-5 h-5 text-primary" />
                   </div>
-                  <CardTitle className="text-lg">{category.title}</CardTitle>
+                  <CardTitle className="text-sm font-bold leading-tight">{category.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <div className="flex flex-wrap gap-2">
@@ -74,7 +79,7 @@ export default function Skills() {
                       <Badge 
                         key={skillIdx} 
                         variant="secondary" 
-                        className="font-mono text-xs"
+                        className="font-mono text-[10px] px-1.5 py-0"
                         data-testid={`badge-skill-${idx}-${skillIdx}`}
                       >
                         {skill}

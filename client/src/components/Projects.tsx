@@ -11,52 +11,40 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: "Fixify – Home Services Platform",
+    title: "Azure Kubernetes Platform – Internal Developer Platform",
     period: "January 2025 – April 2025",
-    description: "MERN-based platform connecting homeowners with service professionals",
+    description: "Production-grade AKS cluster for enterprise microservices",
     achievements: [
-      "Reduced booking failures by 30%",
-      "Implemented OTP login, scheduling, and dashboards",
-      "Optimized backend queries with caching, improving response time by 25%",
-      "Automated CI/CD deployment with Docker and GitHub Actions on Railway"
+      "Deployed AKS with multi-namespace isolation supporting 15+ microservices with 99.9% uptime",
+      "Implemented GitOps workflow using ArgoCD, enabling automated rollbacks and reducing deployment time by 65%",
+      "Configured Prometheus and Grafana with 50+ custom dashboards for proactive incident response",
+      "Created Helm charts reducing service onboarding from 2 days to 2 hours"
     ],
-    technologies: ["Node.js", "React", "MongoDB", "Docker", "GitHub Actions"]
+    technologies: ["AKS", "ArgoCD", "Kubernetes", "Prometheus", "Grafana", "Helm", "GitOps"]
   },
   {
-    title: "Facial Image Denoising using Deep Learning",
-    period: "January 2025 – July 2025",
-    description: "Built advanced neural network models for facial image enhancement",
-    achievements: [
-      "Developed Autoencoder, UNET, and UNET++ models for FER-2013 dataset",
-      "Trained models using MSE loss and Adam optimizer",
-      "UNet++ achieved best performance (PSNR: 28.29 dB, SSIM: 0.907)",
-      "Evaluated with PSNR, SSIM, and visual inspection metrics"
-    ],
-    technologies: ["PyTorch", "Python", "OpenCV", "NumPy"]
-  },
-  {
-    title: "Merkle Tree-Based Authentication System",
+    title: "Fixify – MERN Stack Home Services Platform",
     period: "January 2025 – April 2025",
-    description: "Designed efficient data integrity verification system for IoT",
+    description: "Full-stack service platform with real-time features",
     achievements: [
-      "Designed 32-node Merkle tree with O(log n) efficiency",
-      "Reduced CPU load by 40%",
-      "Implemented AES-CBC encryption for peer-to-peer confidentiality",
-      "Tested tamper resilience with Python-based fault injection"
+      "Built with MongoDB, Express.js, React, and Node.js featuring OTP auth and RBAC",
+      "Containerized with Docker and deployed via Railway with GitHub Actions CI/CD",
+      "Implemented Redis caching and indexing, improving API response time by 25%",
+      "Reduced booking failures by 30% through real-time scheduling logic"
     ],
-    technologies: ["Python", "Cryptography", "IoT"]
+    technologies: ["MongoDB", "Express.js", "React", "Node.js", "Docker", "Redis", "GitHub Actions"]
   },
   {
-    title: "Object Detection in Low-Light Conditions",
-    period: "April 2021 – April 2022",
-    description: "Real-time object detection system for surveillance scenarios",
+    title: "Infrastructure Automation with Terraform",
+    period: "September 2024 – December 2024",
+    description: "Automated cloud provisioning for multi-environment scaling",
     achievements: [
-      "Enhanced low-light images using MIRNet",
-      "Performed real-time detection with YOLOv4",
-      "Achieved 80.3% accuracy for persons and 85% for bicycles",
-      "Outperformed CLAHE and classical methods in evaluation"
+      "Managed 50+ Azure resources across dev/staging/prod with remote state and workspace isolation",
+      "Developed reusable modules for networking, compute, and storage",
+      "Reduced infrastructure deployment time by 80%",
+      "Ensured 100% configuration consistency across environments"
     ],
-    technologies: ["YOLOv4", "MIRNet", "Python", "Computer Vision"]
+    technologies: ["Terraform", "Azure", "IaC", "Automation"]
   }
 ];
 
@@ -65,37 +53,37 @@ export default function Projects() {
     <section id="projects" className="py-20 px-6 bg-muted/30">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-4xl font-semibold mb-4 text-center" data-testid="text-projects-heading">
-          Featured Projects
+          Technical Projects
         </h2>
         <p className="text-muted-foreground text-center mb-12 max-w-2xl mx-auto">
-          Innovative solutions spanning full-stack development, machine learning, and cybersecurity
+          Production-grade implementations focusing on scalability, automation, and reliability
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {projects.map((project, idx) => (
-            <Card key={idx} data-testid={`card-project-${idx}`} className="hover-elevate">
+            <Card key={idx} data-testid={`card-project-${idx}`} className="hover-elevate flex flex-col">
               <CardHeader>
                 <div className="flex flex-wrap items-start justify-between gap-2 mb-2">
-                  <CardTitle className="text-xl">{project.title}</CardTitle>
-                  <span className="text-xs text-muted-foreground">{project.period}</span>
+                  <CardTitle className="text-xl leading-tight">{project.title}</CardTitle>
+                  <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wider">{project.period}</span>
                 </div>
-                <CardDescription>{project.description}</CardDescription>
+                <CardDescription className="font-medium text-foreground/80">{project.description}</CardDescription>
               </CardHeader>
-              <CardContent className="space-y-4">
-                <ul className="space-y-2">
+              <CardContent className="space-y-4 flex-1 flex flex-col">
+                <ul className="space-y-2 flex-1">
                   {project.achievements.map((achievement, achIdx) => (
-                    <li key={achIdx} className="text-sm flex items-start gap-2">
-                      <span className="text-primary mt-1">•</span>
+                    <li key={achIdx} className="text-xs flex items-start gap-2">
+                      <span className="text-primary mt-1.5 h-1 w-1 rounded-full bg-primary flex-shrink-0" />
                       <span>{achievement}</span>
                     </li>
                   ))}
                 </ul>
-                <div className="flex flex-wrap gap-2 pt-2">
+                <div className="flex flex-wrap gap-1.5 pt-4">
                   {project.technologies.map((tech, techIdx) => (
                     <Badge 
                       key={techIdx} 
                       variant="outline" 
-                      className="font-mono text-xs"
+                      className="font-mono text-[9px] px-1 py-0"
                       data-testid={`badge-tech-${idx}-${techIdx}`}
                     >
                       {tech}
