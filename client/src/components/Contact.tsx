@@ -74,7 +74,7 @@ export default function Contact() {
               <div>
                 <h3 className="font-semibold mb-1">Location</h3>
                 <p className="text-sm text-muted-foreground">
-                  Waterloo, Ontario, Canada
+                  Toronto, Ontario, Canada
                 </p>
               </div>
             </div>
