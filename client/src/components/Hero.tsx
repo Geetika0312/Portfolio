@@ -1,7 +1,7 @@
 import { Mail, Linkedin, Phone, Github } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
-import profileImage from "@assets/IMG-20241228-WA0270_1759701160898.jpg";
+import profileImage from "@assets/Profile_1787355641341.png";
 
 export default function Hero() {
   const scrollToSection = (id: string) => {
