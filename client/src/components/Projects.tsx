@@ -11,40 +11,25 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: "Azure Kubernetes Platform – Internal Developer Platform",
-    period: "January 2025 – April 2025",
-    description: "Production-grade AKS cluster for enterprise microservices",
+    title: "Cloud Infrastructure Automation with Terraform & Kubernetes",
+    period: "",
+    description: "Automated, reproducible Azure infrastructure and container orchestration",
     achievements: [
-      "Deployed AKS with multi-namespace isolation supporting 15+ microservices with 99.9% uptime",
-      "Implemented GitOps workflow using ArgoCD, enabling automated rollbacks and reducing deployment time by 65%",
-      "Configured Prometheus and Grafana with 50+ custom dashboards for proactive incident response",
-      "Created Helm charts reducing service onboarding from 2 days to 2 hours"
+      "Provisioned a multi-environment Azure infrastructure stack using Terraform, including compute, storage, and networking, with remote state management for reproducible deployments.",
+      "Containerized an application with Docker and used Kubernetes to orchestrate it, configuring manifests for scaling and rolling updates."
     ],
-    technologies: ["AKS", "ArgoCD", "Kubernetes", "Prometheus", "Grafana", "Helm", "GitOps"]
+    technologies: ["Terraform", "Azure", "Docker", "Kubernetes"]
   },
   {
-    title: "Fixify – MERN Stack Home Services Platform",
-    period: "January 2025 – April 2025",
-    description: "Full-stack service platform with real-time features",
+    title: "Fixify – Home Services Platform",
+    period: "",
+    description: "MERN-based platform connecting homeowners with service professionals",
     achievements: [
-      "Built with MongoDB, Express.js, React, and Node.js featuring OTP auth and RBAC",
-      "Containerized with Docker and deployed via Railway with GitHub Actions CI/CD",
-      "Implemented Redis caching and indexing, improving API response time by 25%",
-      "Reduced booking failures by 30% through real-time scheduling logic"
+      "Built a MERN-based platform connecting homeowners with service professionals, reducing booking failures by 30%.",
+      "Implemented OTP login, scheduling, dashboards and deployed using GitHub Actions.",
+      "Optimized backend queries with caching, improving response time by 25%."
     ],
-    technologies: ["MongoDB", "Express.js", "React", "Node.js", "Docker", "Redis", "GitHub Actions"]
-  },
-  {
-    title: "Infrastructure Automation with Terraform",
-    period: "September 2024 – December 2024",
-    description: "Automated cloud provisioning for multi-environment scaling",
-    achievements: [
-      "Managed 50+ Azure resources across dev/staging/prod with remote state and workspace isolation",
-      "Developed reusable modules for networking, compute, and storage",
-      "Reduced infrastructure deployment time by 80%",
-      "Ensured 100% configuration consistency across environments"
-    ],
-    technologies: ["Terraform", "Azure", "IaC", "Automation"]
+    technologies: ["MongoDB", "Express.js", "React", "Node.js", "GitHub Actions"]
   }
 ];
 
@@ -56,10 +41,10 @@ export default function Projects() {
           Technical Projects
         </h2>
         <p className="text-muted-foreground text-center mb-12 max-w-2xl mx-auto">
-          Production-grade implementations focusing on scalability, automation, and reliability
+          Cloud automation and full-stack applications built for reliability, performance, and real-world impact
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
           {projects.map((project, idx) => (
             <Card key={idx} data-testid={`card-project-${idx}`} className="hover-elevate flex flex-col">
               <CardHeader>

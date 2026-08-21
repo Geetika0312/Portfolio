@@ -1,4 +1,4 @@
-import { Cloud, Server, Shield, Terminal, Database, Code, Layout, Settings } from "lucide-react";
+import { Cloud, Server, Shield, Terminal, Database, Code, Users, Workflow } from "lucide-react";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 
@@ -10,44 +10,39 @@ interface SkillCategory {
 
 const skillCategories: SkillCategory[] = [
   {
-    title: "Cloud & Platform",
+    title: "Cloud Platforms",
     icon: Cloud,
-    skills: ["Azure App Services", "AKS", "Container Apps", "Storage", "Azure Functions", "Key Vault", "Azure DevOps", "Multi-cloud", "Platform-as-a-Product"]
+    skills: ["Microsoft Azure", "App Services", "Container Apps", "Storage Accounts", "DNS", "Networking", "AKS"]
   },
   {
-    title: "Infrastructure as Code",
+    title: "Infrastructure",
     icon: Server,
-    skills: ["Terraform", "Azure Bicep", "ARM Templates", "Ansible", "Infrastructure automation", "Policy-as-Code"]
+    skills: ["Terraform", "Kubernetes", "Docker"]
   },
   {
-    title: "Container & Orchestration",
-    icon: Layout,
-    skills: ["Kubernetes", "AKS", "Docker", "Helm", "Docker Compose", "Microservices"]
+    title: "Scripting & Automation",
+    icon: Workflow,
+    skills: ["PowerShell", "Bash", "Python", "GitHub Actions", "Git"]
   },
   {
-    title: "DevOps & CI/CD",
-    icon: Settings,
-    skills: ["GitHub Actions", "Azure Pipelines", "GitOps", "ArgoCD", "Jenkins", "GitLab CI/CD"]
-  },
-  {
-    title: "Monitoring & Observability",
-    icon: Terminal,
-    skills: ["Prometheus", "Grafana", "Azure Monitor", "Application Insights", "ELK Stack", "Log Analytics", "Tracing"]
-  },
-  {
-    title: "Networking & Security",
+    title: "Identity & Access",
     icon: Shield,
-    skills: ["Azure VNet", "NSGs", "App Gateway", "Load Balancers", "SSL/TLS", "Azure AD (Entra ID)", "RBAC", "Zero Trust"]
+    skills: ["Azure AD (Entra ID)", "SCIM", "RBAC", "IAM"]
   },
   {
-    title: "Scripting & Development",
+    title: "Cloud Administration",
+    icon: Users,
+    skills: ["Microsoft 365", "Exchange Online", "Intune", "User & Device Management"]
+  },
+  {
+    title: "Languages & Frameworks",
     icon: Code,
-    skills: ["PowerShell", "Azure CLI", "Bash", "Python", "C#", "JavaScript", ".NET", "Node.js", "React.js", "REST APIs"]
+    skills: ["C#", ".NET", "JavaScript", "React.js", "Node.js", "REST APIs"]
   },
   {
-    title: "Databases & Data",
+    title: "Databases",
     icon: Database,
-    skills: ["PostgreSQL", "MySQL", "MongoDB", "Azure SQL Database", "Migration", "Performance tuning"]
+    skills: ["PostgreSQL", "MySQL", "MongoDB", "Firebase"]
   }
 ];
 

@@ -10,7 +10,7 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold mb-4">Geetika Hanumara</h3>
             <p className="text-sm text-muted-foreground">
-              Cloud & Infrastructure Engineer specializing in resilient platforms and DevOps automation
+              Cloud Engineer specializing in secure, reliable Azure platforms and infrastructure automation
             </p>
           </div>
 

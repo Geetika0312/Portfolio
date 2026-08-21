@@ -7,8 +7,8 @@ interface Certification {
 }
 
 const certifications: Certification[] = [
-  { title: "Microsoft Certified: Azure Fundamentals (AZ-900)", issuer: "Microsoft" },
-  { title: "Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)", issuer: "Microsoft" }
+  { title: "AZ-900", issuer: "Microsoft Azure Fundamentals" },
+  { title: "SC-900", issuer: "Microsoft Security, Compliance, and Identity Fundamentals" }
 ];
 
 export default function Certifications() {

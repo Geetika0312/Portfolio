@@ -26,7 +26,7 @@ export default function Experience() {
                     <CardTitle className="text-2xl">Cloud & Infrastructure Engineer</CardTitle>
                     <span className="text-sm text-muted-foreground font-medium">November 2025 – Present</span>
                   </div>
-                  <CardDescription className="text-base font-semibold text-foreground">Zomp Inc. | Toronto, Ontario</CardDescription>
+                  <CardDescription className="text-base font-semibold text-foreground">Zomp Inc.</CardDescription>
                 </div>
               </div>
             </CardHeader>
@@ -34,28 +34,41 @@ export default function Experience() {
               <ul className="space-y-3">
                 <li className="flex items-start gap-2">
                   <span className="text-primary mt-1.5 h-1.5 w-1.5 rounded-full bg-primary flex-shrink-0" />
-                  <span>Architected and deployed cloud-native applications on Azure App Services and Azure Container Apps using Docker and Bicep, reducing configuration drift by 40%.</span>
+                  <span>Migrated applications from bare-metal VMs to Azure App Services and Azure Container Apps, containerizing workloads with Docker and improving deployment efficiency by 75%.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-primary mt-1.5 h-1.5 w-1.5 rounded-full bg-primary flex-shrink-0" />
-                  <span>Designed CI/CD pipelines using GitHub Actions and Azure Pipelines for 10+ repositories, reducing release effort by 50% with a 99.5% success rate.</span>
+                  <span>Managed an AKS cluster and its workloads, configuring horizontal and vertical scaling to reduce infrastructure cost by 45%.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-primary mt-1.5 h-1.5 w-1.5 rounded-full bg-primary flex-shrink-0" />
-                  <span>Provisioned PostgreSQL databases with automated backup and DR procedures, ensuring 99.9% uptime.</span>
+                  <span>Replaced ClickOps provisioning in the Azure portal with Terraform, defining infrastructure as version-controlled, reusable modules with remote state management for reproducible deployments.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-primary mt-1.5 h-1.5 w-1.5 rounded-full bg-primary flex-shrink-0" />
-                  <span>Implemented Azure networking (VNets, NSGs, App Gateway) with SSL/TLS and Azure AD RBAC policies for secure multi-tier deployments.</span>
+                  <span>Built and maintained CI/CD pipelines with GitHub Actions across multiple repositories, automating build and deployment workflows and cutting manual release efforts by nearly 50%.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-primary mt-1.5 h-1.5 w-1.5 rounded-full bg-primary flex-shrink-0" />
-                  <span>Established observability with Azure Monitor and Application Insights, reducing MTTD by 60% via custom dashboards and alerts.</span>
+                  <span>Automated routine infrastructure and administration tasks with PowerShell and Bash scripts.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-primary mt-1.5 h-1.5 w-1.5 rounded-full bg-primary flex-shrink-0" />
-                  <span>Built internal developer tools improving productivity and reducing infrastructure request turnaround by 70%.</span>
+                  <span>Configured custom domains and DNS routing for cloud-hosted services, enabling secure and reliable access to internal platforms.</span>
                 </li>
+                {[
+                  "Enforced authentication and RBAC across internal applications, strengthening identity and permission management.",
+                  "Provisioned Azure Storage Accounts and File Shares to centralize secure document access, improving collaboration.",
+                  "Administered a PostgreSQL database with persistent storage for containerized workloads, ensuring durable data retention.",
+                  "Owned an internal issue-tracking platform end-to-end; cutting issue resolution time by approximately 40%.",
+                  "Acted as primary technical contact for client-reported cloud issues, cutting response turnaround by 80%.",
+                  "Troubleshot Microsoft licensing and account provisioning issues to restore user access and minimize downtime."
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-2">
+                    <span className="text-primary mt-1.5 h-1.5 w-1.5 rounded-full bg-primary flex-shrink-0" />
+                    <span>{item}</span>
+                  </li>
+                ))}
               </ul>
             </CardContent>
           </Card>
@@ -79,19 +92,19 @@ export default function Experience() {
               <ul className="space-y-3">
                 <li className="flex items-start gap-2">
                   <span className="text-primary mt-1.5 h-1.5 w-1.5 rounded-full bg-primary flex-shrink-0" />
-                  <span>Developed customized ERP modules in Dynamics 365 using C#, .NET, and SQL Server, improving operational efficiency by 40%.</span>
+                  <span>Integrated Azure services and automated deployments with GitHub Actions, boosting deployment speed by 30%.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-primary mt-1.5 h-1.5 w-1.5 rounded-full bg-primary flex-shrink-0" />
-                  <span>Integrated Azure services and implemented CI/CD pipelines using Docker and GitHub Actions, improving deployment velocity by 30%.</span>
+                  <span>Built custom plugins, Power Automate flows, and REST APIs to automate business processes, reducing manual effort by 25%.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-primary mt-1.5 h-1.5 w-1.5 rounded-full bg-primary flex-shrink-0" />
-                  <span>Built custom APIs and Power Automate flows, reducing manual operational overhead by 25%.</span>
+                  <span>Developed and customized ERP modules in Microsoft Dynamics 365 Finance & Operations using C#, .NET, and SQL, improving financial workflow efficiency by about 40%.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-primary mt-1.5 h-1.5 w-1.5 rounded-full bg-primary flex-shrink-0" />
-                  <span>Optimized database queries and indexing strategies, reducing execution time by 20%.</span>
+                  <span>Extended data entities and optimized SQL Server queries, reducing execution time by 20%.</span>
                 </li>
               </ul>
             </CardContent>
