@@ -1,4 +1,4 @@
-import { Mail, Linkedin, Phone, MapPin } from "lucide-react";
+import { Mail, Linkedin, Github, Phone, MapPin } from "lucide-react";
 import { Card } from "@/components/ui/card";
 
 export default function Contact() {
@@ -61,6 +61,25 @@ export default function Contact() {
                   className="text-sm text-muted-foreground hover:text-primary transition-colors"
                 >
                   +1 382-885-3633
+                </a>
+              </div>
+            </div>
+          </Card>
+
+          <Card className="p-6 hover-elevate" data-testid="card-contact-github">
+            <div className="flex items-start gap-4">
+              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                <Github className="w-6 h-6 text-primary" />
+              </div>
+              <div>
+                <h3 className="font-semibold mb-1">GitHub</h3>
+                <a
+                  href="https://github.com/Geetika0312"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                >
+                  github.com/Geetika0312
                 </a>
               </div>
             </div>

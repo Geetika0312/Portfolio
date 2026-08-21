@@ -52,6 +52,15 @@ export default function Footer() {
               >
                 <Linkedin className="w-4 h-4" />
               </a>
+              <a
+                href="https://github.com/Geetika0312"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-lg bg-muted flex items-center justify-center hover-elevate active-elevate-2"
+                data-testid="link-footer-github"
+              >
+                <Github className="w-4 h-4" />
+              </a>
             </div>
           </div>
         </div>

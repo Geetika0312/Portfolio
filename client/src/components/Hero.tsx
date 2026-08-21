@@ -78,6 +78,17 @@ export default function Hero() {
             <Linkedin className="w-4 h-4" />
             <span className="text-sm">LinkedIn</span>
           </a>
+
+          <a
+            href="https://github.com/Geetika0312"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
+            data-testid="link-github"
+          >
+            <Github className="w-4 h-4" />
+            <span className="text-sm">GitHub</span>
+          </a>
           
           <a 
             href="tel:+13828853633" 
